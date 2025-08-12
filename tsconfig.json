@@ -1,0 +1,16 @@
+{
+	"compilerOptions": {
+		"lib": [
+			"ESNext",
+			"dom",
+			"dom.iterable"
+		],
+		"strict": true,
+		"skipLibCheck": true,
+		"verbatimModuleSyntax": true,
+		"esModuleInterop": true,
+		"moduleDetection": "force",
+		"noUncheckedIndexedAccess": true,
+		"target": "es6"
+	},
+}
